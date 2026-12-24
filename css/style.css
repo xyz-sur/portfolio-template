@@ -428,7 +428,7 @@ button.ac_btn:hover{color:var(--text-color)}
 .po_item:hover figcaption,.po_item:focus-within figcaption{opacity:1}
 @media (hover:none){.po_item figcaption{opacity:1;top:auto;bottom:0;height:auto;transform:translate(-50%,0)}}
 /* foto profil: ganti URL di bawah, mis. url("../img/foto.jpg") */
-.intro_sec .h_bg-image{order:2;background-image:url("https://images.unsplash.com/photo-1514790193030-c89d266d5a9d?w=1200")}
+.intro_sec .h_bg-image{order:2;background-image:url("https://github.com/xyz-sur.png?size=800")}
 .intro_sec .text{display:flex;align-items:center;justify-content:center}
 .intro_sec{display:flex}
 /* efek ketik murni CSS: 3 kalimat bergantian */
@@ -445,3 +445,7 @@ button.ac_btn:hover{color:var(--text-color)}
 }
 @media (max-width:420px){.typer span{font-size:1.4rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.typer span{animation:none}.typer span:first-child{max-width:none;opacity:1}}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-bottom:3rem}
+.card{border:1px solid var(--secondary-color);padding:20px;display:flex;flex-direction:column;align-items:flex-start}
+.card h2{font-size:1.25rem;overflow-wrap:anywhere}.card p{flex:1}.card .ac_btn{margin:0}

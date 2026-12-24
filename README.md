@@ -1,4 +1,4 @@
-# Portfolio Template (HTML + CSS)
+# Portofolio Bang Mansur (HTML + CSS)
 
 Template portofolio statis, tanpa JavaScript dan tanpa build.
 
@@ -10,7 +10,7 @@ Buka `index.html`, atau upload semua file ke hosting statis.
 
 - Isi teks: `index.html`, `about.html`, `portfolio.html`, `contact.html`
 - Warna dan foto profil: `css/style.css`
-- Ganti semua contoh: `email@contoh.com`, link sosial, timeline, persentase skill, gambar project
+- Kalau dipakai sebagai template, ganti nama, kontak, foto, dan daftar project dengan punyamu
 
 ## Beda dari versi React
 - Kursor animasi dan transisi antar halaman dihilangkan (butuh JavaScript)
