@@ -1,0 +1,27 @@
+
+# arsip-aman
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.session
+*.log
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+auth.json
+.dev.vars
+.next/
+.pytest_cache/
+.venv/
+.wrangler/
+__pycache__/
+build/
+dist/
+node_modules/
+target/
+venv/
